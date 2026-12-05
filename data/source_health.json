@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-04T19:41:55.867894+00:00",
+  "checked_at": "2026-12-05T19:13:45.456730+00:00",
   "sources": [
     {
       "company": "Stripe",
       "type": "greenhouse",
       "slug": "stripe",
       "status": "ok",
-      "fetched": 751,
-      "matching": 211,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "fetched": 750,
+      "matching": 209,
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Coinbase",
       "type": "greenhouse",
       "slug": "coinbase",
       "status": "ok",
-      "fetched": 261,
+      "fetched": 259,
       "matching": 15,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Plaid",
@@ -26,16 +26,16 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Brex",
       "type": "greenhouse",
       "slug": "brex",
       "status": "ok",
-      "fetched": 259,
-      "matching": 34,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "fetched": 260,
+      "matching": 37,
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Wise",
@@ -44,7 +44,7 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Paymentology",
@@ -53,7 +53,7 @@
       "status": "ok",
       "fetched": 9,
       "matching": 1,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Kraken",
@@ -62,7 +62,7 @@
       "status": "ok",
       "fetched": 46,
       "matching": 3,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "The Global Talent Co.",
@@ -71,7 +71,7 @@
       "status": "ok",
       "fetched": 18,
       "matching": 4,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Scale Army",
@@ -80,7 +80,7 @@
       "status": "ok",
       "fetched": 60,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Apply Digital",
@@ -89,16 +89,17 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "WON",
       "type": "ashby",
       "slug": "won.ai",
-      "status": "empty",
+      "status": "error",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "company": "Telepatia",
@@ -107,7 +108,7 @@
       "status": "empty",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Yuno",
@@ -116,7 +117,7 @@
       "status": "ok",
       "fetched": 1,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Binance",
@@ -125,7 +126,7 @@
       "status": "ok",
       "fetched": 4,
       "matching": 1,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "DEUNA",
@@ -134,7 +135,7 @@
       "status": "ok",
       "fetched": 7,
       "matching": 1,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Apply Digital",
@@ -143,7 +144,7 @@
       "status": "ok",
       "fetched": 13,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Despegar",
@@ -152,16 +153,16 @@
       "status": "ok",
       "fetched": 99,
       "matching": 2,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Minders",
       "type": "lever",
       "slug": "minders",
       "status": "ok",
-      "fetched": 18,
+      "fetched": 17,
       "matching": 0,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Emma",
@@ -170,7 +171,7 @@
       "status": "ok",
       "fetched": 76,
       "matching": 4,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Aircall",
@@ -179,7 +180,7 @@
       "status": "ok",
       "fetched": 94,
       "matching": 12,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Ebury",
@@ -188,7 +189,7 @@
       "status": "ok",
       "fetched": 180,
       "matching": 16,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "EBANX",
@@ -197,7 +198,7 @@
       "status": "ok",
       "fetched": 40,
       "matching": 13,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     },
     {
       "company": "Aleph",
@@ -206,10 +207,10 @@
       "status": "ok",
       "fetched": 168,
       "matching": 5,
-      "checked_at": "2026-12-04T19:41:55.867894+00:00"
+      "checked_at": "2026-12-05T19:13:45.456730+00:00"
     }
   ],
-  "total_fetched": 2104,
-  "matched": 322,
-  "failed": 0
+  "total_fetched": 2101,
+  "matched": 323,
+  "failed": 1
 }
