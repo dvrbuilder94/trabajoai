@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-08T00:29:02.813515+00:00",
+  "checked_at": "2026-12-08T22:21:24.835827+00:00",
   "sources": [
     {
       "company": "Stripe",
       "type": "greenhouse",
       "slug": "stripe",
       "status": "ok",
-      "fetched": 742,
-      "matching": 205,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "fetched": 740,
+      "matching": 204,
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Coinbase",
       "type": "greenhouse",
       "slug": "coinbase",
       "status": "ok",
-      "fetched": 253,
+      "fetched": 256,
       "matching": 16,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Plaid",
@@ -26,16 +26,16 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Brex",
       "type": "greenhouse",
       "slug": "brex",
       "status": "ok",
-      "fetched": 262,
+      "fetched": 261,
       "matching": 30,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Wise",
@@ -44,7 +44,7 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Paymentology",
@@ -53,34 +53,34 @@
       "status": "ok",
       "fetched": 8,
       "matching": 1,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Kraken",
       "type": "ashby",
       "slug": "kraken.com",
       "status": "ok",
-      "fetched": 47,
+      "fetched": 49,
       "matching": 3,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "The Global Talent Co.",
       "type": "ashby",
       "slug": "the-global-talent-co",
       "status": "ok",
-      "fetched": 20,
+      "fetched": 21,
       "matching": 4,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Scale Army",
       "type": "ashby",
       "slug": "Scale Army Careers",
       "status": "ok",
-      "fetched": 56,
+      "fetched": 53,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Apply Digital",
@@ -89,7 +89,7 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "WON",
@@ -98,7 +98,7 @@
       "status": "error",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00",
+      "checked_at": "2026-12-08T22:21:24.835827+00:00",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -108,7 +108,7 @@
       "status": "empty",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Yuno",
@@ -117,7 +117,7 @@
       "status": "ok",
       "fetched": 1,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Binance",
@@ -126,16 +126,16 @@
       "status": "ok",
       "fetched": 4,
       "matching": 1,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "DEUNA",
       "type": "lever",
       "slug": "deuna",
       "status": "ok",
-      "fetched": 5,
-      "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "fetched": 6,
+      "matching": 1,
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Apply Digital",
@@ -144,34 +144,34 @@
       "status": "ok",
       "fetched": 13,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Despegar",
       "type": "lever",
       "slug": "despegar",
       "status": "ok",
-      "fetched": 97,
+      "fetched": 99,
       "matching": 2,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Minders",
       "type": "lever",
       "slug": "minders",
       "status": "ok",
-      "fetched": 20,
+      "fetched": 22,
       "matching": 0,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Emma",
       "type": "lever",
       "slug": "emma-sleep",
       "status": "ok",
-      "fetched": 72,
+      "fetched": 70,
       "matching": 4,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Aircall",
@@ -180,16 +180,16 @@
       "status": "ok",
       "fetched": 95,
       "matching": 12,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Ebury",
       "type": "greenhouse",
       "slug": "ebury",
       "status": "ok",
-      "fetched": 179,
-      "matching": 16,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "fetched": 178,
+      "matching": 15,
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "EBANX",
@@ -198,7 +198,7 @@
       "status": "ok",
       "fetched": 41,
       "matching": 14,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     },
     {
       "company": "Aleph",
@@ -206,11 +206,11 @@
       "slug": "aleph",
       "status": "ok",
       "fetched": 166,
-      "matching": 5,
-      "checked_at": "2026-12-08T00:29:02.813515+00:00"
+      "matching": 6,
+      "checked_at": "2026-12-08T22:21:24.835827+00:00"
     }
   ],
-  "total_fetched": 2081,
+  "total_fetched": 2083,
   "matched": 313,
   "failed": 1
 }
