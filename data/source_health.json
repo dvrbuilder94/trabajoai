@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-12-28T21:28:15.436535+00:00",
+  "checked_at": "2026-12-29T18:46:59.183053+00:00",
   "sources": [
     {
       "company": "Stripe",
       "type": "greenhouse",
       "slug": "stripe",
       "status": "ok",
-      "fetched": 722,
-      "matching": 204,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "fetched": 720,
+      "matching": 205,
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Coinbase",
       "type": "greenhouse",
       "slug": "coinbase",
       "status": "ok",
-      "fetched": 213,
+      "fetched": 211,
       "matching": 12,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Plaid",
@@ -26,7 +26,7 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Brex",
@@ -35,7 +35,7 @@
       "status": "ok",
       "fetched": 283,
       "matching": 34,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Wise",
@@ -44,7 +44,7 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Paymentology",
@@ -53,34 +53,34 @@
       "status": "ok",
       "fetched": 7,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Kraken",
       "type": "ashby",
       "slug": "kraken.com",
       "status": "ok",
-      "fetched": 47,
+      "fetched": 46,
       "matching": 3,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "The Global Talent Co.",
       "type": "ashby",
       "slug": "the-global-talent-co",
       "status": "ok",
-      "fetched": 22,
+      "fetched": 23,
       "matching": 4,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Scale Army",
       "type": "ashby",
       "slug": "Scale Army Careers",
       "status": "ok",
-      "fetched": 73,
+      "fetched": 76,
       "matching": 3,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Apply Digital",
@@ -89,7 +89,7 @@
       "status": "disabled",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "WON",
@@ -98,7 +98,7 @@
       "status": "error",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00",
+      "checked_at": "2026-12-29T18:46:59.183053+00:00",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -108,7 +108,7 @@
       "status": "empty",
       "fetched": 0,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Yuno",
@@ -117,7 +117,7 @@
       "status": "ok",
       "fetched": 1,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Binance",
@@ -126,7 +126,7 @@
       "status": "ok",
       "fetched": 4,
       "matching": 1,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "DEUNA",
@@ -135,7 +135,7 @@
       "status": "ok",
       "fetched": 6,
       "matching": 1,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Apply Digital",
@@ -144,25 +144,25 @@
       "status": "ok",
       "fetched": 11,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Despegar",
       "type": "lever",
       "slug": "despegar",
       "status": "ok",
-      "fetched": 96,
+      "fetched": 98,
       "matching": 1,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Minders",
       "type": "lever",
       "slug": "minders",
       "status": "ok",
-      "fetched": 19,
+      "fetched": 18,
       "matching": 0,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Emma",
@@ -171,7 +171,7 @@
       "status": "ok",
       "fetched": 61,
       "matching": 5,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Aircall",
@@ -179,8 +179,8 @@
       "slug": "aircallioinc",
       "status": "ok",
       "fetched": 98,
-      "matching": 16,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "matching": 15,
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Ebury",
@@ -189,7 +189,7 @@
       "status": "ok",
       "fetched": 185,
       "matching": 22,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "EBANX",
@@ -198,7 +198,7 @@
       "status": "ok",
       "fetched": 49,
       "matching": 17,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     },
     {
       "company": "Aleph",
@@ -207,7 +207,7 @@
       "status": "ok",
       "fetched": 108,
       "matching": 8,
-      "checked_at": "2026-12-28T21:28:15.436535+00:00"
+      "checked_at": "2026-12-29T18:46:59.183053+00:00"
     }
   ],
   "total_fetched": 2005,
